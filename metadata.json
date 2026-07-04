@@ -1,0 +1,6 @@
+{
+  "name": "Kitabah Touch",
+  "description": "Progressive Web App to practice Arabic writing (Maharah Kitabah) with interactive canvas and digital typing, designed with sleek Gen Z aesthetic styles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

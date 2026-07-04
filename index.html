@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Kitabah Touch - Pembelajaran Maharah Kitabah Madrasah Aliyah</title>
+    <!-- PWA Settings -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0f172a" id="theme-meta" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Kitabah Touch" />
+    <link rel="apple-touch-icon" href="https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&q=80&w=192&h=192" />
+  </head>
+  <body class="bg-slate-50 text-slate-900 transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- Offline Service Worker Registration (Disabled for Preview) -->
+    <script>
+      // if ('serviceWorker' in navigator) {
+      //   window.addEventListener('load', () => {
+      //     navigator.serviceWorker.register('/sw.js')
+      //       .then((reg) => console.log('Service Worker registered successfully!', reg.scope))
+      //       .catch((err) => console.log('Service Worker registration failed:', err));
+      //   });
+      // }
+    </script>
+  </body>
+</html>
+
